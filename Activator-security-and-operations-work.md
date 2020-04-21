@@ -38,5 +38,9 @@
 
 * Add request/correlation id for tracing request -> execute -> response -> client
 
+* Add signature verification on activation (by policy). Have to add signature generation to KGrid CLI
+
+* Add self-test (by policy)on activation 
+
 
 
