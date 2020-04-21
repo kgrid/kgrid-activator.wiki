@@ -1,3 +1,0 @@
-- consider a Python proxy Activator using Pyro4 on the server, and Pyrolite client in Java. Consider packaging the Activator and/or the Pyro4 server in a container to make it easier to get started. Need to know how to lode Python modules from Payloads into the server.
-
-- Consider how to possible create execution environments (implemented as ServiceAdaptors) that can run an execution environment as a singleton. Also for remote execution environments (access via ProxyService Adaptor), we could expose a "load()" method that would put the code into the engine just once. WE might need to check that it's been loaded, or have a way to "unload," "reload," or invalidate it
