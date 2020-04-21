@@ -12,6 +12,11 @@
 
 ##### Provide deployment examples (incl. container)
 
+##### Clarify and enforce `dev` mode vs. `prod` mode
+
+
+#
+
 ### Selected stories
 
 * Establish `dev` and `prod` profiles with associated policy properties; default=prod
