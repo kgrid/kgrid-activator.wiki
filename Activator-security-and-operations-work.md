@@ -4,11 +4,11 @@
 
 ##### Secure Admin, Shelf, Import/Export, Request APIS 
 
-##### Sandbox runtimes
+##### Sandbox runtimes (KOs)
 
-##### Limit Access to KO artifacts (expose metadata and service)
+##### Limit Access to KO artifacts (but expose metadata and service)
 
-##### Improve observability
+##### [Improve observability](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-features.html)
 
 ##### Provide deployment examples (incl. container)
 
