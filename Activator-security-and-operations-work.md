@@ -18,7 +18,7 @@
 
 * Turn off import/export API by policy (prod)
 
-* Stop exposing object artifacts via `shelf` API (prod); still need proxy adapter and embedded runtime access, 
+* Reduce exposure of object artifacts via `shelf` API (prod); still need _proxy adapter_ and embedded runtime access, 
 
 * Clean up `/kos` API, e.g. always allow metadata and service access via API (should not need deployment and artifact access)
 
