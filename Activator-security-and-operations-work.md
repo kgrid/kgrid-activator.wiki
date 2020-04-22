@@ -45,7 +45,7 @@
 
 * Add signature verification on activation (by policy). Have to add signature generation to KGrid CLI
 
-* Add self-test (by policy)on activation 
+* Add self-test (by policy) on activation 
 
 
 
